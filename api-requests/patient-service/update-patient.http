@@ -1,0 +1,16 @@
+### Upadte an existing patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "registeredDate": "2025-12-04",
+  "firstName": "Yuki",
+  "lastName": "Kun",
+  "email": "yuki.kun@gmail.com",
+  "address": "akihabra main street",
+  "dateOfBirth": "1999-01-05"
+}
+
+###
+
+

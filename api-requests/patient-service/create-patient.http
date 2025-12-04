@@ -1,0 +1,13 @@
+### GET request to create patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "firstName": "Myamoto",
+  "lastName": "Musashi",
+  "email": "myamoto.musashi@gmail.com",
+  "address": "akihabra main street",
+  "dateOfBirth": "1584-01-05",
+  "registeredDate": "2025-12-12"
+}
+###
